@@ -1,3 +1,4 @@
+
 # EduSync
 
 EduSync — учебная образовательная платформа на HTML, CSS и JavaScript.
