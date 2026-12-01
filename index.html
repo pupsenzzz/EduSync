@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduSync — образовательная платформа</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="EduSync — главная">
+      <span class="brand-mark">E</span><span>EduSync</span>
+    </a>
+    <nav><a href="#courses">Мои курсы</a><a href="#progress">Прогресс</a></nav>
+    <div class="avatar" title="Профиль">К</div>
+  </header>
+
+  <main class="container">
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">ОБРАЗОВАТЕЛЬНАЯ ПЛАТФОРМА</p>
+        <h1>Учись в своём темпе</h1>
+        <p class="subtitle">Развивай навыки, проходи курсы и отслеживай свой прогресс.</p>
+      </div>
+      <div class="welcome-art" aria-hidden="true"><span>✦</span><span>⌘</span><span>▱</span></div>
+    </section>
+
+    <section class="progress-panel" id="progress">
+      <div class="progress-copy">
+        <p class="eyebrow">ТВОЙ РЕЗУЛЬТАТ</p>
+        <h2>Продолжай обучение!</h2>
+        <p>Ты уже на пути к новым знаниям.</p>
+      </div>
+      <div class="progress-stat">
+        <strong>35%</strong>
+        <span>общий прогресс</span>
+        <div class="progress-track"><span style="width:35%"></span></div>
+      </div>
+    </section>
+
+    <section class="courses-section" id="courses">
+      <div class="section-heading">
+        <div><p class="eyebrow">ТВОЯ ОБУЧАЮЩАЯ ПРОГРАММА</p><h2>Мои курсы</h2></div>
+        <span class="course-count" id="courseCount">3 курса</span>
+      </div>
+
+      <label class="search-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="courseSearch" type="search" placeholder="Поиск по курсам..." autocomplete="off">
+        <kbd>Поиск</kbd>
+      </label>
+
+      <div class="course-grid" id="courseList">
+        <article class="course-card" data-search="основы javascript javascript программирование">
+          <div class="course-art art-yellow"><span>JS</span><i>✦</i></div>
+          <div class="course-body">
+            <span class="tag">ПРОГРАММИРОВАНИЕ</span>
+            <h3>Основы JavaScript</h3>
+            <p>Изучи основы языка JavaScript и научись создавать интерактивные сайты.</p>
+            <div class="card-bottom"><span>Уроков: 12</span><strong>40%</strong></div>
+            <div class="mini-track"><span style="width:40%"></span></div>
+          </div>
+        </article>
+
+        <article class="course-card" data-search="git и github контроль версий разработка">
+          <div class="course-art art-purple"><span>⌘</span><i>✦</i></div>
+          <div class="course-body">
+            <span class="tag">РАЗРАБОТКА</span>
+            <h3>Git и GitHub</h3>
+            <p>Освой контроль версий и научись работать с удалёнными репозиториями.</p>
+            <div class="card-bottom"><span>Уроков: 8</span><strong>25%</strong></div>
+            <div class="mini-track"><span style="width:25%"></span></div>
+          </div>
+        </article>
+
+        <article class="course-card" data-search="базы данных sql хранение данных">
+          <div class="course-art art-blue"><span>DB</span><i>✦</i></div>
+          <div class="course-body">
+            <span class="tag">ТЕХНОЛОГИИ</span>
+            <h3>Базы данных</h3>
+            <p>Познакомься с базами данных, таблицами и основами языка SQL.</p>
+            <div class="card-bottom"><span>Уроков: 10</span><strong>40%</strong></div>
+            <div class="mini-track"><span style="width:40%"></span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>По вашему запросу курсы не найдены.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 EduSync · Учись и развивайся</footer>
+</body>
+</html>
