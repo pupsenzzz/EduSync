@@ -1,3 +1,4 @@
+
 document.addEventListener("DOMContentLoaded", () => {
   const searchInput = document.getElementById("courseSearch");
   const cards = Array.from(document.querySelectorAll(".course-card"));
@@ -12,6 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const searchableText = `${card.dataset.search} ${card.textContent}`.toLocaleLowerCase("ru");
       const isVisible = searchableText.includes(query);
       card.hidden = !isVisible;
+
       if (isVisible) visibleCount += 1;
     });
 
@@ -20,5 +22,13 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   searchInput.addEventListener("input", updateCourses);
+
+  searchInput.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      searchInput.value = "";
+      updateCourses();
+    }
+  });
+
   updateCourses();
 });
